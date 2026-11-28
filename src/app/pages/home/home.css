@@ -1,0 +1,219 @@
+.about-text p {
+    font-size: 16px;
+    line-height: 1.9;
+    color: #62535A;
+    margin-bottom: 14px;
+    text-align: justify;
+}
+
+.about-text p:last-child {
+    margin-bottom: 0;
+}
+
+/* EDUCATION TIMELINE */
+
+.education-section {
+    padding: 35px 0;
+}
+
+.education-timeline {
+    position: relative;
+    margin-top: 35px;
+    padding-left: 55px;
+}
+
+/* Vertical line */
+.education-timeline::before {
+    content: "";
+    position: absolute;
+    left: 12px;
+    top: 10px;
+    bottom: 20px;
+    width: 3px;
+    background-color: #C69AA8;
+}
+
+/* Timeline item */
+.timeline-item {
+    position: relative;
+    padding-bottom: 45px;
+    transition: 0.3s ease;
+}
+
+/* Timeline circle */
+.timeline-item::before {
+    content: "";
+    position: absolute;
+    left: -51px;
+    top: 5px;
+    width: 17px;
+    height: 17px;
+    background-color: white;
+    border: 3px solid #C69AA8;
+    border-radius: 50%;
+    transition: 0.3s ease;
+}
+
+/* Hover effect */
+.timeline-item:hover::before {
+    background-color: #461D2C;
+    border-color: #461D2C;
+    transform: scale(1.2);
+}
+
+.timeline-content h3 {
+    color: #461D2C;
+    font-size: 20px;
+    font-weight: 650;
+    margin-bottom: 8px;
+    line-height: 1.5;
+}
+
+.institution {
+    color: #62535A;
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.timeline-date {
+    color: #9B7180;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.education-cgpa {
+    display: inline-block;
+    margin-top: 12px;
+    background-color: #F0E7EB;
+    color: #461D2C;
+    padding: 5px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+
+    .education-timeline {
+        padding-left: 42px;
+    }
+
+    .timeline-item::before {
+        left: -38px;
+    }
+
+    .education-timeline::before {
+        left: 12px;
+    }
+
+    .timeline-content h3 {
+        font-size: 17px;
+    }
+
+}
+
+
+/* ACADEMIC PROJECTS */
+
+.projects-section {
+    padding: 35px 0;
+}
+
+.projects-intro {
+    color: #62535A;
+    margin-bottom: 25px;
+    font-size: 15px;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+    margin-top: 25px;
+}
+
+.project-card {
+    background-color: #FFFFFF;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #E6D6DC;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.project-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 22px rgba(70, 29, 44, 0.10);
+    border-color: #C69AA8;
+}
+
+.project-category {
+    display: inline-block;
+    color: #9B7180;
+    background-color: #F0E7EB;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.7px;
+    margin-bottom: 15px;
+}
+
+.project-card h3 {
+    color: #461D2C;
+    font-size: 18px;
+    line-height: 1.5;
+    margin-bottom: 12px;
+}
+
+.project-card p {
+    color: #62535A;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 18px;
+}
+
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.project-tags span {
+    background-color: #FAF6F7;
+    color: #70465D;
+    border: 1px solid #E6D6DC;
+    padding: 5px 11px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* Responsive layout */
+
+@media (max-width: 768px) {
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-card {
+        padding: 20px;
+    }
+
+}
+/* Main paragraph text */
+section p {
+    color: #222222;
+}
+
+/* Project descriptions */
+.project-card p {
+    color: #222222;
+}
+
+/* Education details */
+.institution {
+    color: #222222;
+}
