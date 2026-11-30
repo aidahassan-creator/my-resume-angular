@@ -1,59 +1,116 @@
-# MyResumeAngular
+# My Resume Angular
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.3.0.
+A personal resume website developed using **Angular** as part of the web development tutorial submission. This project transforms a static resume website into a Single Page Application (SPA) with multiple navigable pages.
 
-## Development server
+## Live Website
 
-To start a local development server, run:
+[View My Resume Website](https://aidahassan-creator.github.io/my-resume-angular/)
+
+## Project Overview
+
+This website presents my personal profile, educational background, technical skills, academic projects, interests, and contact information in a digital resume format.
+
+The application was developed using Angular and Angular Router to enable navigation between different pages without reloading the entire website.
+
+## Features
+
+- **Home Page** – Displays personal profile, introduction, education, and academic projects.
+- **Hobbies Page** – Showcases personal interests and technical skills.
+- **Contact Page** – Provides contact information and professional links.
+- **Resume Download** – Allows visitors to view or download the resume in PDF format.
+- **Page Navigation** – Uses Angular Router to navigate between pages.
+
+## Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| Angular | Frontend framework |
+| TypeScript | Application logic |
+| HTML | Website structure |
+| CSS | Styling and layout |
+| Angular Router | Navigation between pages |
+| Git & GitHub | Version control and repository hosting |
+| GitHub Pages | Website deployment |
+
+## Project Structure
+
+```text
+my-resume-angular/
+├── public/
+│   ├── images/
+│   └── resume/
+├── src/
+│   └── app/
+│       ├── pages/
+│       │   ├── home/
+│       │   ├── hobbies/
+│       │   └── contact/
+│       ├── app.html
+│       ├── app.routes.ts
+│       └── app.ts
+├── angular.json
+├── package.json
+└── README.md
+```
+
+## Installation and Setup
+
+1. Clone this repository:
+
+```bash
+git clone https://github.com/aidahassan-creator/my-resume-angular.git
+```
+
+2. Navigate to the project directory:
+
+```bash
+cd my-resume-angular
+```
+
+3. Install the dependencies:
+
+```bash
+npm install
+```
+
+4. Start the development server:
 
 ```bash
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+5. Open the application in your browser:
 
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
+```text
+http://localhost:4200/
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+## Build and Deployment
+
+The application is deployed using GitHub Pages.
+
+Build the production version:
 
 ```bash
-ng generate --help
+ng build --configuration=production --base-href "/my-resume-angular/"
 ```
 
-## Building
-
-To build the project run:
+Publish the generated build:
 
 ```bash
-ng build
+npx angular-cli-ghpages --dir=dist/my-resume-angular/browser
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+## Author
 
-## Running unit tests
+**NOR AIDA MAISARAH BINTI HASSAN**
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+Bachelor of Arts (Hons.) Linguistics and Information Technology  
+Universiti Utara Malaysia (UUM)
 
-```bash
-ng test
-```
+- GitHub: [aidahassan-creator](https://github.com/aidahassan-creator)
+- LinkedIn: [Aida Maisarah](https://www.linkedin.com/in/aidamaisarah26/)
 
-## Running end-to-end tests
+---
 
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+*Developed as part of an Angular web development tutorial submission.*
