@@ -7,22 +7,53 @@
 </header>
 
 <nav>
-    <a href="index.html">Home</a>
-    <a href="hobbies.html">Hobbies</a>
-    <a href="contact.html">Contact</a>
+    <a routerLink="/">Home</a>
+    <a routerLink="/hobbies">Hobbies</a>
+    <a routerLink="/contact">Contact</a>
 </nav>
 
     <main>
-        <section>
-            <h2>My Interests</h2>
-            <ul>
-                <li>Watching Korean dramas and Running Man</li>
-                <li>Learning languages</li>
-                <li>Designing digital content</li>
-                <li>Exploring web development</li>
-                <li>Teaching and learning Bahasa Melayu</li>
-            </ul>
-        </section>
+
+<section class="interests-section">
+  <h2>My Interests</h2>
+
+  <div class="interests-grid">
+
+    <div class="interest-card">
+        <img src="/images/runningman-logo.png"
+            alt="Running Man Logo"
+            class="runningman-logo">
+
+        <h3>Korean Entertainment</h3>
+        <p>Watching Korean dramas and Running Man.</p>
+    </div>
+
+    <div class="interest-card">
+      <div class="interest-icon">🌍</div>
+      <h3>Language Learning</h3>
+      <p>Exploring languages and linguistics.</p>
+    </div>
+
+    <div class="interest-card">
+      <div class="interest-icon">🎨</div>
+      <h3>Digital Design</h3>
+      <p>Designing creative digital content.</p>
+    </div>
+
+    <div class="interest-card">
+      <div class="interest-icon">💻</div>
+      <h3>Web Development</h3>
+      <p>Exploring web technologies and development.</p>
+    </div>
+
+    <div class="interest-card">
+      <div class="interest-icon">📚</div>
+      <h3>Malay Language Education</h3>
+      <p>Teaching and learning Bahasa Melayu.</p>
+    </div>
+
+  </div>
+</section>
 
 
 <section>

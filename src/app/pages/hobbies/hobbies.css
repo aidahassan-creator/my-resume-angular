@@ -1,0 +1,91 @@
+
+/* My Interests */
+
+.interests-section {
+  margin-bottom: 50px;
+}
+
+.interests-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+  margin-top: 28px;
+}
+
+.interest-card {
+    background-image:
+        linear-gradient(
+            rgba(255, 255, 255, 0.42),
+            rgba(255, 255, 255, 0.42)
+        ),
+        url('/images/background_kotak.jpg');
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    border: 1px solid #f0dfe7;
+    border-radius: 15px;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(69, 27, 45, 0.08);
+    transition: 0.3s;
+}
+
+.interest-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 10px 25px rgba(69, 27, 45, 0.12);
+  border-color: #c99aaa;
+}
+
+.interest-icon {
+  width: 65px;
+  height: 65px;
+  background: #f4e6ec;
+  border-radius: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  margin: 0 auto 15px;
+}
+
+.interest-card h3 {
+  color: #451b2d;
+  font-size: 17px;
+  margin-bottom: 10px;
+}
+
+.interest-card p {
+  color: #66515b;
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 650px) {
+  .interests-grid {
+    grid-template-columns: 1fr;
+  }
+}
+/* Running Man Interest Card */
+
+.running-man-card {
+    text-align: center;
+}
+
+.runningman-logo {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.running-man-card p {
+    line-height: 1.8;
+    font-size: 14px;
+    color: #451b2d;
+    max-width: 450px;
+    margin: 0 auto;
+}
